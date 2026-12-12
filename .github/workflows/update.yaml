@@ -89,7 +89,6 @@ jobs:
             mv -- "$temp" "$output"
           }
 
-          convert 'https://jiang.netlify.app' jiang.yaml
           convert 'https://iwxf.netlify.app' iwxf.yaml
 
       - name: Commit and force push to master
